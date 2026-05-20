@@ -1,0 +1,14 @@
+{
+  "buildCommand": "echo 'Building frontend...'",
+  "outputDirectory": "frontend",
+  "installCommand": "npm install",
+  "env": {
+    "API_URL": "@api_url"
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/frontend/$1"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+logs/
+.env
+.env.local
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+openclaw.db
+openclaw.db-*
+
+.vercel
